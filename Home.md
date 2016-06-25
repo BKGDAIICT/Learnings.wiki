@@ -6,3 +6,10 @@ command line command auto-correction refer [this](https://github.com/nvbn/thefuc
 
 Some useful linux commands and utilities [dv](https://wiki.archlinux.org/index.php/Command-line_shell) [fdv](http://searchenterpriselinux.techtarget.com/tutorial/77-useful-Linux-commands-and-utilities) [dc ](http://www.cyberciti.biz/tips/bash-aliases-mac-centos-linux-unix.html)
 [sa](Help us cut cost by not downloading the whole site! Use of automated download sofware ("harvesters") such as wget, httrack, etc. causes the site to quickly exceed its bandwidth limitation and therefore is expressedly prohibited. For more details on this, take a look)
+
+
+touch file creation [wc](http://askubuntu.com/questions/21556/how-to-create-an-empty-file-from-command-line)
+
+how to give permissions to a file in ubuntu sudo chmod -R o+rw /var/www  [wc](http://stackoverflow.com/questions/23251963/how-do-i-change-file-permissions-in-ubuntu)[s](http://www.thegeekstuff.com/2010/06/chmod-command-examples/)
+
+man and --help
