@@ -1,0 +1,1 @@
+Help us cut cost by not downloading the whole site! Use of automated download sofware ("harvesters") such as wget, httrack, etc. causes the site to quickly exceed its bandwidth limitation and therefore is expressedly prohibited. For more details on this, take a look
